@@ -197,6 +197,9 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 /* Download button (front and end covers): the same pill, with the arrow
    turned to point down, so on hover it drops through the circle */
 .cta--download .cta__icon { transform: rotate(90deg); }
+/* on the dark photo covers the pill turns see-through on hover, so the text goes white */
+.cta--download { transition: background-color 0.35s var(--ease), color 0.35s var(--ease); }
+.cta--download:hover { color: var(--white); }
 .hero__intro .cta--download { align-self: flex-start; margin-top: 18px; }
 .contacts__people .cta--download { margin-block: 12px 4px; }
 /* hover colours per focus area (Media Hub keeps the default orange) */
